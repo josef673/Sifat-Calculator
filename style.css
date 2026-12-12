@@ -95,15 +95,6 @@ body {
 
 }
 
-.btn:hover{
-    transform: translateY(-3px);
-    background: linear-gradient(145deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.08));
-    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3), 0 0 18px rgba(0, 220, 255, 0.1);
-}
-.btn:active{
-    transform: scale(0.94);
-}
-
 .function{
     color: #ff7de5;
     background: linear-gradient(145deg, rgba(255, 90, 210, 0.2), rgba(255, 90, 210, 0.06));
