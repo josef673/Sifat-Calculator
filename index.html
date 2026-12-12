@@ -45,8 +45,7 @@
     </div>
 </body>
 <script>
-    
-const display = document.querySelector(".display");
+    const display = document.querySelector(".display");
 const operator = document.querySelectorAll(".operator");
 const number = document.querySelectorAll(".number");
 const decimal = document.querySelector(".decimal");
@@ -54,7 +53,7 @@ const decimal = document.querySelector(".decimal");
 let saveValue = "";
 
 number.forEach((element) => {
-  element.addEventListener("click", () => {
+  element.addEventListener("pointerdown", () => {
     if (saveValue == "0") {
       saveValue = "";
       saveValue += element.innerText;
@@ -67,7 +66,7 @@ number.forEach((element) => {
 });
 
 operator.forEach((element) => {
-  element.addEventListener("click", () => {
+  element.addEventListener("pointerdown", () => {
     let checkOpr = display.innerText.slice(-1);
 
     if ("+-%*/".includes(checkOpr)) {
@@ -79,7 +78,7 @@ operator.forEach((element) => {
 });
 
 // Decimal Button
-decimal.addEventListener("click", () => {
+decimal.addEventListener("pointerdown", () => {
   let abc = display.innerText.split(/[+%*/-]/).pop();
   if (abc.includes(".")) {
     return;
@@ -90,31 +89,31 @@ decimal.addEventListener("click", () => {
 });
 
 // Equal Button
-document.querySelector(".equal").addEventListener("click", ()=>{
-    saveValue = eval(display.innerText);
-    display.innerText = saveValue;
-})
+document.querySelector(".equal").addEventListener("pointerdown", () => {
+  saveValue = eval(display.innerText);
+  display.innerText = saveValue;
+});
 
 // All Clear button
-document.getElementById("clear").addEventListener("click",()=>{
-    saveValue = 0;
-    display.innerText = saveValue;
-})
+document.getElementById("clear").addEventListener("pointerdown", () => {
+  saveValue = 0;
+  display.innerText = saveValue;
+});
 
 // Delete Button
-document.getElementById("del").addEventListener("click",()=>{
-    saveValue = display.innerText.slice(0, -1);
+document.getElementById("del").addEventListener("pointerdown", () => {
+  saveValue = display.innerText.slice(0, -1);
 
-    if(saveValue == ""){
-        display.innerText = "0"
-    } else{
-        display.innerText = saveValue;
-    }
+  if (saveValue == "") {
+    display.innerText = "0";
+  } else {
+    display.innerText = saveValue;
+  }
+});
 
-})
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js");
-}
+        }
 
 </script>
 </html>
