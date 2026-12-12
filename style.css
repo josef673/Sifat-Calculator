@@ -135,3 +135,29 @@ body {
 button {
   touch-action: manipulation;
         }
+.welcome {
+    position: fixed;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: 8px;
+
+    background: linear-gradient(90deg, #ff7de5, #62efff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    z-index: 100;
+}
+
+.footer-text {
+    position: absolute;
+    top: calc(50% + 310px);
+
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: rgba(190, 225, 240, 0.65);
+}
+
