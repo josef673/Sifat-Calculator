@@ -132,3 +132,6 @@ body {
 .zero{
     grid-column: span 2;
 }
+button {
+  touch-action: manipulation;
+        }
