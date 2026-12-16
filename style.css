@@ -7,6 +7,8 @@
 
 html, body {
   min-height: 100%;
+  touch-action: manipulation;
+  overscroll-behavior: none;
 }
 
 body {
