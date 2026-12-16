@@ -97,3 +97,9 @@ const notepadButtons = document.getElementById("notepadButtons");
 button2.addEventListener("click", function () {
     notepadButtons.classList.add("hide");
 });
+// Button chaple halka vibration
+document.addEventListener("pointerdown", (e) => {
+  if (e.target.closest("button") && navigator.vibrate) {
+    navigator.vibrate(10);
+  }
+});
