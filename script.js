@@ -1,3 +1,4 @@
+serviceWorker.register("sw.js")
 const homePage = document.getElementById("homePage");
 const calculatorPage = document.getElementById("calculatorPage");
 function showPage(page) {
