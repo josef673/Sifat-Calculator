@@ -1,4 +1,3 @@
-serviceWorker.register("sw.js")
 const homePage = document.getElementById("homePage");
 const calculatorPage = document.getElementById("calculatorPage");
 function showPage(page) {
@@ -107,3 +106,4 @@ button3.addEventListener("click", function () {
   }, 600);
 
 });
+serviceWorker.register("sw.js")
