@@ -106,4 +106,6 @@ button3.addEventListener("click", function () {
   }, 600);
 
 });
-serviceWorker.register("sw.js")
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}
