@@ -113,6 +113,9 @@ if ("serviceWorker" in navigator) {
 const filenamePopup = document.getElementById("filename");
 const saveBtn = document.querySelector("#secondGroup .button2");
 
+// Popup-কে body-এর সরাসরি child করা
+document.body.appendChild(filenamePopup);
+
 saveBtn.addEventListener("click", function () {
   filenamePopup.classList.toggle("show");
 });
