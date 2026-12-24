@@ -110,8 +110,11 @@ button3.addEventListener("click", function () {
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js");
 }
-const saveBtn = document.querySelector("#secondGroup .button2");
 const filenamePopup = document.getElementById("filename");
+const saveBtn = document.querySelector("#secondGroup .button2");
+
+// Popup-কে body-এর সরাসরি child করা
+document.body.appendChild(filenamePopup);
 
 saveBtn.addEventListener("click", function () {
   filenamePopup.classList.toggle("show");
