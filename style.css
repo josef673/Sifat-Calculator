@@ -442,7 +442,7 @@ body {
   text-align: center;
 }
 .pop {
-  position: fixed;
+  positio
   top: 50%;
   left: 30%;
   transform: translate(-50%, -50%);
@@ -482,19 +482,20 @@ body {
 }
 #filename {
   display: flex;
-  position: absolute;
-  top: 60px;
+  position: fixed;
+
+  top: 50%;
   left: 50%;
-  transform: translateX(-50%) scale(0);
-  transform-origin: top center;
 
   width: 250px;
   height: 90px;
-  z-index: 99999;
 
+  transform: translate(-50%, -50%) scale(0);
+  transform-origin: center center;
+
+  z-index: 999999;
   opacity: 0;
   visibility: hidden;
-  border-radius: 50%;
 
   transition:
     transform 0.4s ease,
@@ -503,7 +504,7 @@ body {
 }
 
 #filename.show {
-  transform: translateX(-50%) scale(1);
+  transform: translate(-50%, -50%) scale(1);
   opacity: 1;
   visibility: visible;
   border-radius: 12px;
