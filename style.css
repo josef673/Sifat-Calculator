@@ -422,109 +422,53 @@ body {
   font: 20px/1.5 Arial, sans-serif;
   outline: none;
 }
-
-/* Back and Save stay side by side and have their own layout */
+/* Back and Save buttons */
 #secondGroup .note-buttons {
   display: flex;
   flex-direction: row;
   gap: 10px;
   width: 100%;
   flex: 0 0 auto;
+  position: relative;
+  overflow: visible;
 }
 
 #secondGroup .note-buttons .button2,
-#secon#filename {
-  display: flex;
-  position: fixed;
-
-  top: 50%;
-  left: 50%;
-
-  width: 250px;
-  height: 90px;
-
-  z-index: 9999999;
-
-  transform: translate(-50%, -50%) scale(0);
-  transform-origin: center;
-
-  opacity: 0;
-  visibility: hidden;
-
-  transition: all 0.4s ease;
-}
-
-#filename.show {
-  transform: translate(-50%, -50%) scale(1);
-  opacity: 1;
-  visibility: visible;
-}note-buttons .button3 {
+#secondGroup .note-buttons .button3 {
+  display: block;
   flex: 1 1 0;
   width: auto;
   min-width: 0;
   height: 50px;
   margin-top: 0;
-  text-align: center;
 }
-.pop {
-  positio
-  top: 50%;
-  left: 30%;
-  transform: translate(-50%, -50%);
-  height: 200px;
-  width: 250px;
-  border: none;
-  border-radius: 15px;
-  background: #867dff;
-  z-index: 9999;
+
+/* Popup */
+#filename {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: -3px;
-  padding: 10px;
-  box-sizing: border-box;
-}
-.pop .name{
-  height: 40px;
-  width: 200px;
-  margin-top: 10px;
-  border-radius: 8px;
-  border: none;
-  outline: none;
-}
-.pop .sub{
-  margin-top: 20px;
-  height: 40px;
-  width: 200px;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-};
-.note-buttons {
-  display: flex;
-  position: relative;
-  visibility: visible;
-  opacity: 1;
-  overflow: visible;
-}
-#filename {
-  display: flex;
-  position: fixed;
+  gap: 8px;
 
+  position: fixed;
   top: 50%;
   left: 50%;
 
   width: 250px;
-  height: 90px;
+  height: 200px;
+  padding: 10px;
 
+  background: #867dff;
+  border-radius: 15px;
   z-index: 9999999;
 
-  transform: translate(-50%, -50%) scale(0);
+  transform: translate(-50%, -50%) scale(0.02);
   transform-origin: center;
 
   opacity: 0;
   visibility: hidden;
+  pointer-events: none;
 
   transition: all 0.4s ease;
 }
@@ -533,4 +477,25 @@ body {
   transform: translate(-50%, -50%) scale(1);
   opacity: 1;
   visibility: visible;
+  pointer-events: auto;
+}
+
+/* Popup input */
+#filename .name {
+  height: 40px;
+  width: 200px;
+  margin: 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* Popup Save button */
+#filename .sub {
+  height: 40px;
+  width: 200px;
+  margin: 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
 }
