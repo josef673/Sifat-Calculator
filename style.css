@@ -478,17 +478,33 @@ body {
 }
 .note-buttons {
   position: relative;
+  overflow: visible;
 }
-
 #filename {
-  display: none;
+  display: flex;
   position: absolute;
   top: 60px;
   left: 50%;
-  transform: translateX(-50%);
-  z-index: 9999;
+  transform: translateX(-50%) scale(0);
+  transform-origin: top center;
+
+  width: 250px;
+  height: 90px;
+  z-index: 99999;
+
+  opacity: 0;
+  visibility: hidden;
+  border-radius: 50%;
+
+  transition:
+    transform 0.4s ease,
+    opacity 0.3s ease,
+    border-radius 0.4s ease;
 }
 
 #filename.show {
-  display: flex;
+  transform: translateX(-50%) scale(1);
+  opacity: 1;
+  visibility: visible;
+  border-radius: 12px;
 }
