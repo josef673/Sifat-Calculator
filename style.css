@@ -500,9 +500,13 @@ body {
   border: none;
   border-radius: 8px;
   cursor: pointer;
-}
+};
 .note-buttons {
-  position: fixed;
+  display: flex;
+  position: relative;
+  visibility: visible;
+  opacity: 1;
+  overflow: visible;
 }
 #filename {
   display: flex;
