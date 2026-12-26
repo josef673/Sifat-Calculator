@@ -137,7 +137,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const submitButton = document.getElementById("submit");
 
   let openedFromFolder = false;
-
+  let openedFromFolder = false
 
   // =========================
   // GROUP ANIMATION
@@ -167,7 +167,7 @@ document.addEventListener("DOMContentLoaded", function () {
   createButton.addEventListener("click", () => {
 
     openedFromFolder = false;
-
+    currentNoteId = null;
     noteInput.value = "";
     filenameInput.value = "";
     popup.classList.remove("show");
